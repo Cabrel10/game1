@@ -1,0 +1,38 @@
+# Fichiers de compilation
+*.o
+*.a
+*.so
+*.exe
+
+# Répertoires de build
+build/
+bin/
+
+# Fichiers d'éditeur
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers de débogage
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Fichiers de sauvegarde
+*.bak
+*.tmp
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration locale
+config.local.h
+
+# Dépendances
+*.d
